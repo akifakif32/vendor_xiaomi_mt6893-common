@@ -1,6 +1,6 @@
 service vendor.mitee.mtdservice-1-2 /vendor/bin/mtd_mitee@1.2
     class hal
-    group system keystore drmrpc
+    group system keystore drmrpc mediadrm
     disabled
 
 on property:sys.boot_completed=1 && property:ro.boot.tee_type=1
